@@ -48,7 +48,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 
 ## Cloud Platforms
 
-*Public and Private Cloud Platforms.*
+*Public and Private Cloud Platforms*
 
 - [Amazon Web Services (AWS)](https://aws.amazon.com/) - Cloud Computing Services.
 - [Google Cloud Platform (GCP)](https://cloud.google.com/) - Cloud Computing Services.
