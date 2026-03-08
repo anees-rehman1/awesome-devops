@@ -11,7 +11,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 
 ## Contents
 
-- [Cloud Platforms](#cloud-platforms)
+- [Cloud Platforms](#cloud-platform)
 - [Open Source Cloud Platforms](#open-source-cloud-platforms)
 - [Operating Systems](#operating-systems)
 - [Package Management & System Configuration](#package-management--system-configuration)
@@ -65,7 +65,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 
 ## Open Source Cloud Platforms
 
-*Private, Public and Hybrid open-source Cloud Platforms.*
+*Private, Public and Hybrid open-source Cloud Platforms*
 
 - [Openstack](https://www.openstack.org/) - Open source software for creating private and public clouds.
 - [Apache CloudStack](https://cloudstack.apache.org/) - Designed to deploy and manage large networks of virtual machines.
@@ -77,7 +77,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 
 ## Operating Systems
 
-*Operating Systems - Server Platform.*
+*Operating Systems - Server Platform*
 
 - [Ubuntu](https://ubuntu.com/) - Enterprise Open Source and Linux.
 - [Rocky Linux](https://rockylinux.org/) - Open-source enterprise operating system designed to be 100% bug-for-bug compatible with Red Hat Enterprise Linux.
